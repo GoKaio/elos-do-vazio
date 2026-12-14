@@ -216,7 +216,6 @@ elos-do-vazio/
 - 📖 **Guias de Jogabilidade:** [`docs/COMO_JOGAR.txt`](docs/COMO_JOGAR.txt) • [`docs/GUIA_PERSONAGENS_E_INIMIGOS.txt`](docs/GUIA_PERSONAGENS_E_INIMIGOS.txt) • [`docs/GUIA_TODOS_OS_BOSSES.txt`](docs/GUIA_TODOS_OS_BOSSES.txt)
 - 📜 [**Histórico de Versões (`CHANGELOG.md`)**](CHANGELOG.md) • [**Guia de Contribuição (`CONTRIBUTING.md`)**](CONTRIBUTING.md)
 - 🎵 **Áudio e SFX:** créditos detalhados em [`assets/audio/CREDITOS_AUDIO.txt`](assets/audio/CREDITOS_AUDIO.txt) (Flare RPG / FantasyCore — CC-BY-SA 3.0 / CC0).
-- 🤖 **Desenvolvimento:** projeto desenvolvido pela **GoZygrid Studios** com auxílio de **Inteligência Artificial**.
 - ⚖️ **Licença:** código-fonte Python sob licença [**MIT**](LICENSE).
 
 <div align="center">
